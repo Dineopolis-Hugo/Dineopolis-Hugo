@@ -3,7 +3,7 @@
 
 Me chamo dineopolis Hugo e atualmente estou Estudando Engenharia de software no Instituto federal da paraíba **(IFPB)** e aqui estarão meus projetos 
 
-## |🤖 Linguagens e tecnologias estudadas|
+## | 🤖 Linguagens e tecnologias estudadas |
  <img 
   align="left"
   alt="JAVA"
