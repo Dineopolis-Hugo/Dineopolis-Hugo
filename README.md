@@ -26,7 +26,16 @@ Me chamo dineopolis Hugo e atualmente estou Estudando Engenharia de software no 
   title="FLASK"
   width="30px"
   style="padding-right: 10px"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" />        
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" /> 
+
+  
+ <img 
+  align="left"
+  alt="C++"
+  title="C++"
+  width="30px"
+  style="padding-right: 10px"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" /> 
 
   <img
   align="left"
